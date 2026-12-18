@@ -1,0 +1,13 @@
+# elenamyers76 local ignores (610010)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+*.log
+coverage.xml
+.mypy_cache/
